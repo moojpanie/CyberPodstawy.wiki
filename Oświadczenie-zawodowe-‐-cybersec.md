@@ -1,4 +1,9 @@
-Jestem wysoce zmotywowanym i sumiennym entuzjastą cyberbezpieczeństwa. Rok 2024 poświęcam na mocny rozwój i dokumentowanie ścieżki swojego celu - zdobycie pracy w cyberbezpieczeństwie. Do swoich mocnych stron zaliczam etyczne podejmowanie decyzji, determinację w dążeniu do osięgnięcia celu (rozwiązania problemu) i więlką przyjemność z pogłębiania wiedzy z zakresu cyberbezpieczeństwa. 
+Jestem wysoce zmotywowanym i sumiennym entuzjastą cyberbezpieczeństwa. 
+Rok 2024 poświęcam na mocny rozwój i dokumentowanie ścieżki swojego celu - zdobycie pracy w cyberbezpieczeństwie. 
+### _Do swoich mocnych stron zaliczam_ : 
+   * etyczne podejmowanie decyzji, 
+   * determinację w dążeniu do osięgnięcia celu (rozwiązania problemu) 
+   * więlką przyjemność z pogłębiania wiedzy z zakresu cyberbezpieczeństwa. 
 
 ### W najbliższym czasie planuje rozwijać swoje umiejętności i wiedzę poprzez:
 1. Uczestnictwo w certyfikowanych kursach i szkoleniach
@@ -16,6 +21,6 @@ Jestem wysoce zmotywowanym i sumiennym entuzjastą cyberbezpieczeństwa. Rok 202
 
           
 
-Najbardziej interesuje mnie testowanie webaplikacji i zabezpieczeń sieci, jednak chcę podczas dążenia do RedTeamowej strony mocy, poznać dobrze przeciwnika zdobyć mocne fundamenty niebieskich :)
-Przy okazji chętnie przestrzegam znajomych o nowych zagrożeniach w sieci. 
+Najbardziej interesuje mnie testowanie bezpieczeństwa webaplikacji i zabezpieczeń sieci, jednak chcę podczas dążenia do RedTeamowej strony mocy, poznać dobrze przeciwnika zdobyć mocne fundamenty niebieskich :)
+Wiem że moje mocne strony ułatwią mi osiągniecie mojego celu.
 
