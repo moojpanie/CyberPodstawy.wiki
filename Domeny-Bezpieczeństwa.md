@@ -3,7 +3,7 @@
    * **ograniczanie ryzyka** - posiadanie odpowiednich procedur i zasad, aby możliwie szybko ograniczyć skutki ryzyka takiego jak naruszenie
    * **zgodność [compilance]**  - podstawowa metoda stosowana do rozwijania wewnętrznych zasad organizacji polityki bezpieczeństwa, wymagań regulacyjnych i niezależnych standardów
    * **ciągłość działania**  - zdolność organizacji do utrzymania codziennej produktywności poprzez ustanowienie planów odzyskiwania po awarii 
-   * **regulacje prawne **- Przestrzeganie zasad i oczekiwań dotycących zachowania mającego na celu zminimalizowanie zaniedbań, nadużyć lub oszustw
+   * **regulacje prawne ** - Przestrzeganie zasad i oczekiwań dotycących zachowania mającego na celu zminimalizowanie zaniedbań, nadużyć lub oszustw
 
 # 2. Bezpieczeńśtwo aktywów [Asset Security] 
    * Zabezpieczani zasobów cyfrowych i fizycznych
