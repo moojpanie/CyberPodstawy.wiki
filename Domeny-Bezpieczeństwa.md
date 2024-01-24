@@ -5,6 +5,10 @@
    * **ciągłość działania**  - zdolność organizacji do utrzymania codziennej produktywności poprzez ustanowienie planów odzyskiwania po awarii 
    * **regulacje prawne ** - Przestrzeganie zasad i oczekiwań dotycących zachowania mającego na celu zminimalizowanie zaniedbań, nadużyć lub oszustw
 
-# 2. Bezpieczeńśtwo aktywów [Asset Security] 
-   * Zabezpieczani zasobów cyfrowych i fizycznych
+# 2. Bezpieczeństwo aktywów [Asset Security] 
+   * Zabezpieczanie zasobów cyfrowych i fizycznych
    * przechowywanie, konserwacja, niszczenie danych
+Oznacza to że aktywami jak PII lub SPII należy obchodzić się w sposób bezpieczny niezależnie od tego, czy są 
+* przechowywane na komputerze, 
+* przesyłane w sieci takiej jak internet,
+* gromadzone fizycznie 
