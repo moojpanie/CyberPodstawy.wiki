@@ -34,7 +34,7 @@
    * Ograniczenie dostępu użytkownikom jedynie do tego czego potrzebują. 
    * Np. Uzywanie tego samego loginu administratora - nie można sprawdzić kto ma dostęp do danych i cięzko rozróżnić normalnej aktywności od aktora.
 
-         * **Identyfikacja** - użytkownik weryfikuje swoją tożsamośc poprzez podanie nazwy użytkownika, karty dostępu, danych biometrycznych
+         ***Identyfikacja** - użytkownik weryfikuje swoją tożsamośc poprzez podanie nazwy użytkownika, karty dostępu, danych biometrycznych
          * **Uwierzytelnianie** - proces weryfikacji mający na celu potwierdzenie tożsamości danej osoby (hasło lub pin)
          * **Autoryzacja** - następuje po potwierdzeniu tożsamości użytkownika - wiąże się z poziomem dostępu zależącego od roli w organizacji
          * **Odpowiedzialność** - monitorowanie i rejestrowanie dziłań użytkownikó, jak próby logowania, aby udowodnić, ze systemy i dane są wykorzytsywane prawidłowo
@@ -52,8 +52,8 @@
 # 7. Operacje bezpieczeństwa 
    * Koncentruje się na prowadzeniu dochodzeń i wdrażaniu środków zapobiegawczych
          **Dochodzenie** 
-              * Rozpoczyna się po zidentyfikowaniu incydentu związanego z bezpieczeństwem 
-              * Wymaga to zwiększonego poczucia pilności, aby zminimalizować potencjalne ryzyko dla organizacji. 
+           * Rozpoczyna się po zidentyfikowaniu incydentu związanego z bezpieczeństwem 
+           * Wymaga to zwiększonego poczucia pilności, aby zminimalizować potencjalne ryzyko dla organizacji. 
               * W przypadku trwającego ataku, łagodzenie ataku i zapobieganie jego dalszej eskalacji
               * Ochrona informacji prywatnych przed atakującymi
             Po Neutralizacji zagrożenia:
