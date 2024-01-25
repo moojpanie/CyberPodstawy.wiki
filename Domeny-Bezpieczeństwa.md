@@ -61,3 +61,7 @@
      * W celu zidentyfikowania należy przeprowadzić cyfrowe dochodzenie kryminalistyczne (jak i dlaczego doszło do naruszenia)
      * Pomaga to zespołom ds. Bezpieczeństwa określić obszary wymagające poprawy oraz wprowadzić środki zapobiegawcze w celu złagodzenia przyszłych ataków
    
+# 8. Bezpieczeństwo tworzenia oprogramowania
+   * koncentruje się na stosowaniu praktyk bezpiecznego kodowania. 
+   * tworzenie bezpiecznych aplikacji i usług
+   * Cykl życia oprogramowania - Efktywny proces stosowany przez zespoły, gdzie każda faza przechodzi przeglądy bezpieczeńśtwa 
