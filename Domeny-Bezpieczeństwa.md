@@ -27,3 +27,37 @@
    * Bezpieczne sieci zapewniają bezpieczeńśtwo danych i komunikacji w organizacji 
    * Lokalnie, W chmurze, podczas łączenia się z usługami
    * Np. ochrona dostępu podczas pracy zdalnej i łaczenia się z usługamiz sieci publicznej
+
+# 5. Zarządzanie tożsamością i dostępem [Identity and access managment IAM]
+   * Dostęp i autoryzacja
+   * Upewnienie się że użytkownicy przestrzegają ustalonych zasad kontroli i zarządzania zasobami
+   * Ograniczenie dostępu użytkownikom jedynie do tego czego potrzebują. 
+   * Np. Uzywanie tego samego loginu administratora - nie można sprawdzić kto ma dostęp do danych i cięzko rozróżnić normalnej aktywności od aktora.
+
+         * **Identyfikacja** - użytkownik weryfikuje swoją tożsamośc poprzez podanie nazwy użytkownika, karty dostępu, danych biometrycznych
+         * **Uwierzytelnianie** - proces weryfikacji mający na celu potwierdzenie tożsamości danej osoby (hasło lub pin)
+         * **Autoryzacja** - następuje po potwierdzeniu tożsamości użytkownika - wiąże się z poziomem dostępu zależącego od roli w organizacji
+         * **Odpowiedzialność** - monitorowanie i rejestrowanie dziłań użytkownikó, jak próby logowania, aby udowodnić, ze systemy i dane są wykorzytsywane prawidłowo
+
+# 6. Ocena i testowanie bezpieczeństwa
+   * Przeprowadzanie testów kontroli bezpieczeńśtwa 
+   * zbieranie i analizowanie danych 
+   * przeprowadzanie audytów bezpieczeństwa w celu monitorowania ryzyka, zagrożeń i słabych punktów
+          
+      Testowanie kontroli bezpieczeństwa, mMoże pomóc organizacji zidentyfikować nowe lepsze sposoby łagodzenia zagrożeń, ryzyka itp. 
+         * zbadanie celów i zadań organizacji 
+         * Ocena czy stosowane kontrole faktycznie osiągają cele
+         * Regularne zbieranie i analizowanie danych dotyczących bezpieczeństwa pomaga również zapobiegać zagrożeniom organizacji
+
+# 7. Operacje bezpieczeństwa 
+   * Koncentruje się na prowadzeniu dochodzeń i wdrażaniu środków zapobiegawczych
+         **Dochodzenie** 
+              * Rozpoczyna się po zidentyfikowaniu incydentu związanego z bezpieczeństwem 
+              * Wymaga to zwiększonego poczucia pilności, aby zminimalizować potencjalne ryzyko dla organizacji. 
+              * W przypadku trwającego ataku, łagodzenie ataku i zapobieganie jego dalszej eskalacji
+              * Ochrona informacji prywatnych przed atakującymi
+            Po Neutralizacji zagrożenia:
+              * Odbiór cyfrowy i fizyczny -  dowody niezbędne do przeprowadzenia dochodzenia kryminalistycznego
+              * W celu zidentyfikowania należy przeprowadzić cyfrowe dochodzenie kryminalistyczne (jak i dlaczego doszło do naruszenia)
+              * Pomaga to zespołom ds. Bezpieczeństwa określić obszary wymagające poprawy oraz wprowadzić środki zapobiegawcze w celu złagodzenia przyszłych ataków
+   
