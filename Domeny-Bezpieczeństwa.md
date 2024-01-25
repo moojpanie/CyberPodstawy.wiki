@@ -17,4 +17,13 @@
    *Odpowiednia utylizacja dysków/danych - pewnośc że nie będzie można odzyskać z nich danych
 
 # 3. Architektura i inżynieria bezpieczeństwa
-   *Optymalizacja bezpieczeństwa danych poprzez zapewnienie skutecznyc narzędzi
+   * Optymalizacja bezpieczeństwa danych poprzez zapewnienie skutecznych narzędzi
+   * istnieją systemy i procesy mające na celu ochronę aktywów i danych organizacji
+   * Wspólna odpowiedzialność oznacza, że osoby w organizacja odgrywają aktywną rolę w obniżaniu ryzyka i utrzymania bezpieczeństwa fizycznego i wirtualnego
+   * Zasady zgłaszania problemów związanych z bezpieczeństwem - szybkie i skuteczne rozwiązanie problemów
+
+# 4. Bezpieczeństwo komunikacji i sieci 
+   * Zarządzanie i zabezpieczanie sieci fizycznych i komunikacji bezprzewodowej
+   * Bezpieczne sieci zapewniają bezpieczeńśtwo danych i komunikacji w organizacji 
+   * Lokalnie, W chmurze, podczas łączenia się z usługami
+   * Np. ochrona dostępu podczas pracy zdalnej i łaczenia się z usługamiz sieci publicznej
