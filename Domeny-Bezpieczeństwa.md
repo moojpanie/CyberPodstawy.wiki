@@ -1,9 +1,18 @@
 # 1. Bezpieczeństwo i zarządzanie ryzykiem [Security and risk management] 
    * **Definiowanie celów i założeń bezpieczeństwa** -  Dzięki temu Organizacje mogą zmniejszyć ryzyko dla krytycznych zasobów i danych (PII czy dane osobowe)
-   * **ograniczanie ryzyka** - posiadanie odpowiednich procedur i zasad, aby możliwie szybko ograniczyć skutki ryzyka takiego jak naruszenie
+   * **Procesy ograniczania ryzyka** - posiadanie odpowiednich procedur i zasad, aby możliwie szybko ograniczyć skutki ryzyka takiego jak naruszenie
    * **zgodność [compilance]**  - podstawowa metoda stosowana do rozwijania wewnętrznych zasad organizacji polityki bezpieczeństwa, wymagań regulacyjnych i niezależnych standardów
-   * **ciągłość działania**  - zdolność organizacji do utrzymania codziennej produktywności poprzez ustanowienie planów odzyskiwania po awarii 
+   * **Plany ciągłości działania**  - zdolność organizacji do utrzymania codziennej produktywności poprzez ustanowienie planów odzyskiwania po awarii 
    * **regulacje prawne** - Przestrzeganie zasad i oczekiwań dotycących zachowania mającego na celu zminimalizowanie zaniedbań, nadużyć lub oszustw
+   * **Etyka zwodowa i organizacja**
+
+Procesy projektowania bezpieczeńśtwa Informacji Infosec:
+   * Reagowanie na incydenty
+   * Zarządzanie podatnościami
+   * Bezpieczeństwo aplikacji
+   * Bezpieczeństwo w chmurze
+   * Bezpieczeństwo infrastruktury
+Zespół ds. bezpieczeńśtwa może potrzebować zmiany sposobu traktowania danych osobowych PII aby zachować zgodnośc z ogólnym rozporządzeniem Unii Europejskiej o ochronie danych (RODO)
 
 # 2. Bezpieczeństwo aktywów [Asset Security] 
    * Zabezpieczanie zasobów cyfrowych i fizycznych
@@ -39,7 +48,7 @@
      * **Autoryzacja** - następuje po potwierdzeniu tożsamości użytkownika - wiąże się z poziomem dostępu zależącego od roli w organizacji
      * **Odpowiedzialność** - monitorowanie i rejestrowanie dziłań użytkownikó, jak próby logowania, aby udowodnić, ze systemy i dane są wykorzytsywane prawidłowo
 
-# 6. Ocena i testowanie bezpieczeństwa
+# 6. Ocena i testowanie bezpieczeństwa [Security assessment and testing]
    * Przeprowadzanie testów kontroli bezpieczeńśtwa 
    * zbieranie i analizowanie danych 
    * przeprowadzanie audytów bezpieczeństwa w celu monitorowania ryzyka, zagrożeń i słabych punktów
@@ -49,7 +58,7 @@
          * Ocena czy stosowane kontrole faktycznie osiągają cele
          * Regularne zbieranie i analizowanie danych dotyczących bezpieczeństwa pomaga również zapobiegać zagrożeniom organizacji
 
-# 7. Operacje bezpieczeństwa 
+# 7. Operacje bezpieczeństwa [Security operations]
    * Koncentruje się na prowadzeniu dochodzeń i wdrażaniu środków zapobiegawczych
      **Dochodzenie** 
      * Rozpoczyna się po zidentyfikowaniu incydentu związanego z bezpieczeństwem 
@@ -61,7 +70,7 @@
      * W celu zidentyfikowania należy przeprowadzić cyfrowe dochodzenie kryminalistyczne (jak i dlaczego doszło do naruszenia)
      * Pomaga to zespołom ds. Bezpieczeństwa określić obszary wymagające poprawy oraz wprowadzić środki zapobiegawcze w celu złagodzenia przyszłych ataków
    
-# 8. Bezpieczeństwo tworzenia oprogramowania
+# 8. Bezpieczeństwo tworzenia oprogramowania [ SOftware development security ]
    * koncentruje się na stosowaniu praktyk bezpiecznego kodowania. 
    * tworzenie bezpiecznych aplikacji i usług
    * Cykl życia oprogramowania - Efktywny proces stosowany przez zespoły, gdzie każda faza przechodzi przeglądy bezpieczeńśtwa 
