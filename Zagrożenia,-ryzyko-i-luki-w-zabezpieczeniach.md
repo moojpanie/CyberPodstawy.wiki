@@ -1,7 +1,7 @@
 Bezpieczeństwo obejmuje ochornę organizacji i ludzi przed zagrożeniami, ryzykiem i lukami w zabezpieczeniach. 
 
 # 1. Zarządanie ryzykiem
-      Podstawowym celem organizacji jest ochrona aktywów. ** Zasób** to przedmiot postrzegany jako mający wartość dla organizacji. Zasoby mogą być cyfrowe lub fizyczne. Przykłady zasobów cyfrowych obejmują dane osobowe pracowników, klientów lub dostawców, takie jak: 
+Podstawowym celem organizacji jest ochrona aktywów. ** Zasób** to przedmiot postrzegany jako mający wartość dla organizacji. Zasoby mogą być cyfrowe lub fizyczne. Przykłady zasobów cyfrowych obejmują dane osobowe pracowników, klientów lub dostawców, takie jak: 
    * Numery ubezpieczenia społecznego (SSN) 
    * Unikane krajowe numery identyfikacyjne przydzielane osobom fizycznym
    * Daty urodzenia
