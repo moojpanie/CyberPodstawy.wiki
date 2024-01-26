@@ -17,12 +17,14 @@ Strategie stosowane do zarządzania ryzykiem:
 
 # 2. Najczęstsze współczesne zagrożenia, ryzyko i luki w 
 
-### **Zagrożenie** każda okoliczność lub wydarzenie, które może mieć negatywny wpływ na aktywa. 
+### **Zagrożenie** 
+każda okoliczność lub wydarzenie, które może mieć negatywny wpływ na aktywa. 
 Niezbędne jest zrozumienie typowych zagrożeń ponieważ będzie to częścią pracy:
    * **Zagrożenia wewnętrzne** - pracownicy lub dostawcy nadużywają swojego autoryzowanego dostępu w celu uzyskania danych, które mogą zaszkodzić organizacji.
    * **Zaawansowane trwałe zagrożenia (APT)**: ugrupowanie zagrażające utrzymuje nieautoryzowany dostęp do systemu przez dłuższy czas
 
-### **Ryzyko** - wszystko , co może mieć wpływ na poufność, integralność lub dostępność zasobu. Podstawową formułą określania poziomu ryzyka jest to, że ryzyko równa się prawdopodobieństwu zagrożenia. Można o tym pomyśleć: ryzyko polega na spóźnieniu się do pracy, a zagrożenia to ruch uliczny, wypadek, przebicie opony itp. 
+### **Ryzyko** 
+wszystko , co może mieć wpływ na poufność, integralność lub dostępność zasobu. Podstawową formułą określania poziomu ryzyka jest to, że ryzyko równa się prawdopodobieństwu zagrożenia. Można o tym pomyśleć: ryzyko polega na spóźnieniu się do pracy, a zagrożenia to ruch uliczny, wypadek, przebicie opony itp. 
 
 Czynniki wpływająe na prawdopodobieństwo wystąpienia ryzyka:
    * Ryzyko zewnętrzne: wszystko, co znajduje się na zewnątrz organizacji i może wyrządzić szkodę zasobom organizacji, na przykład podmioty zagrażające próbujące uzyskać dostęp do prywatnych informacji
