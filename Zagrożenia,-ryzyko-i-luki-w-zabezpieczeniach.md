@@ -16,7 +16,7 @@ Strategie stosowane do zarządzania ryzykiem:
    * Łagodzenie: Zmniejszanie wpływu znanego ryzka
 
 ### Ramy zarządzania ryzykiem NIS lub RMF:
-   1. Przygotowanie - działania niezbędne do zarządzaniem zagrożenia dla bezpieczeństwa i prywatności zanim nastąpi naruszenie ( monitorowanie )
+  1. Przygotowanie - działania niezbędne do zarządzaniem zagrożenia dla bezpieczeństwa i prywatności zanim nastąpi naruszenie ( monitorowanie )
    2. Kategoryzowanie - rozwijanie procesów i zadań zarządania ryzykiem. Przemyśleć w jaki sposób poufnośc integralność i dostępność może mieć wpływ na systemy.
    3. Wybór - wybór, dostosowanie  dokumentacji kontrolnej chroniących organizacje
    4. Wdrożenie - dostosowanie, wdrożenie planów bezpieczeństwa i prywatności dla organizacji
