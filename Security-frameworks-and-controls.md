@@ -1,4 +1,4 @@
-# CYBERSECURITY FRAMEWORK
+## CYBERSECURITY FRAMEWORK
 Ramy bezpieczeństwa (struktura): wytyczne określające ogólne ramy, wykorzystywane do planowania pomocy w ograniczeniu ryzyka,  zagrożenia danych i prywatności. Mają pomóc organizacjom w identyfikacji, ocenie i zarządzaniu ryzykiem w zakresie cyberbezpieczeństwa np:
 * ataki socjotechniczne 
 * ataki ransomware
@@ -14,7 +14,7 @@ Ramy bezpieczeństwa:
 * punkty wyjścia do tworzenia własnych zasad
 * procesy bezpieczeństwa
 
-# CONTROLS
+## CONTROLS
 **Kontrole bezpieczeństwa** to zabezpieczenia zaprojektowane w celu ograniczenia określonych zagrożeń bezpieczeństwa. Kontrole bezpieczeńśtwa to środki stosowane przez organizacje w celu zmniejszenia ryzyka
 Typy kontroli (do ochrony wrażliwych danych):
 
@@ -53,4 +53,4 @@ Ramy i mechanizmy kontrolne cyberbezpieczeństwa są wykorzystywane łącznie w 
 * **Międzynarodowa Organizacja Normalizacyjna/Międzynarodowa Komisja Elektrotechniczna (ISO/IEC) 27001** - Uznaną i stosowaną na arenie międzynarodowej ramą jest ISO/IEC 27001. Rodzina norm ISO 27000 umożliwia organizacjom wszystkich sektorów i wielkości zarządzanie bezpieczeństwem aktywów, takich jak informacje finansowe, własność intelektualna, dane pracowników i informacje powierzone stronom trzecim. Ramy te określają wymagania dotyczące systemu zarządzania bezpieczeństwem informacji, najlepszych praktyk i kontroli, które wspierają zdolność organizacji do zarządzania ryzykiem. Chociaż norma ISO/IEC 27001 nie wymaga stosowania określonych mechanizmów kontrolnych, zapewnia zbiór mechanizmów kontrolnych, których organizacje mogą używać w celu poprawy swojego stanu bezpieczeństwa.
 
 
-# TRAIDA CIA
+## TRAIDA CIA
