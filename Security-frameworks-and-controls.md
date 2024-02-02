@@ -54,3 +54,14 @@ Ramy i mechanizmy kontrolne cyberbezpieczeństwa są wykorzystywane łącznie w 
 
 
 ## TRAIDA CIA
+
+1. Confidentiality (poufność)
+    tylko autoryzowani użytkownicy mogą uzyskać dostęp do określonych zasobów lub danych. W organizacji poufność można zwiększyć poprzez wdrożenie zasad projektowania, takich jak zasada najmniejszych uprawnień. Zasada najmniejszych uprawnień ogranicza dostęp użytkowników jedynie do informacji potrzebnych do wykonywania zadań związanych z pracą. Ograniczanie dostępu to jeden ze sposobów zachowania poufności i bezpieczeństwa prywatnych danych. 
+
+Uczciwość
+
+2. Integrity (Integralność) 
+  koncepcja, że ​​dane są poprawne, autentyczne i wiarygodne w sposób możliwy do sprawdzenia. Niezbędne jest posiadanie protokołów pozwalających na weryfikację autentyczności danych. Jednym ze sposobów sprawdzenia integralności danych jest kryptografia, która służy do przekształcania danych, aby osoby nieupoważnione nie mogły ich odczytać ani manipulować (NIST, 2022). Innym przykładem tego, jak organizacja może wdrożyć integralność, jest umożliwienie szyfrowania, czyli procesu konwertowania danych z formatu czytelnego na format zakodowany. Szyfrowanie może służyć do zapobiegania dostępowi i zapewniania, że ​​dane, takie jak wiadomości na wewnętrznej platformie czatu organizacji, nie mogą zostać naruszone.
+
+3. Availability (dostępność)
+oznacza, że ​​dane są dostępne dla tych, którzy są upoważnieni do ich wykorzystania. Jeśli system spełnia zarówno zasady dostępności, jak i poufności, dane można wykorzystać w razie potrzeby. W miejscu pracy może to oznaczać, że organizacja umożliwia zdalnym pracownikom dostęp do swojej wewnętrznej sieci w celu wykonywania ich pracy. Warto zaznaczyć, że dostęp do danych w sieci wewnętrznej jest w dalszym ciągu ograniczony, w zależności od tego, jakiego rodzaju dostępu potrzebują pracownicy, aby wykonywać swoją pracę. Jeśli na przykład pracownik pracuje w dziale księgowości organizacji, może potrzebować dostępu do kont firmowych, ale nie do danych związanych z bieżącymi projektami rozwojowymi. 
