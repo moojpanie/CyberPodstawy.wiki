@@ -72,12 +72,18 @@ Frameworki uzywane jako punkt wyjścia do opracownia planów minimalizujących r
 * NIST - siedziba w USA, ale zawarte wskazówki są w stanie pomóc analitykom bezpieczeństwa na całym świecie. Wskazują podstawowe praktyki w zakresie cyberbezpieczeństwa. 
 * Narodowy Instytut Normalizacji i Technologii
 
-* Framework CSF składa się ze standardów, wytycznych i  najlepszych praktyk w celu zarządzania ryzykiem cyberbezpieczenstwa. Ten framework jest powszechnie szanowany i akceptowalny. Składa się z pięciu podstawowych funkcji:
-  1. Identyfikacja
+* Framework NIS  CSF składa się ze standardów, wytycznych i  najlepszych praktyk w celu zarządzania ryzykiem cyberbezpieczenstwa. Ten framework jest powszechnie szanowany i akceptowalny. 
+ Składa się z pięciu podstawowych funkcji:
+  1. Identyfikacja 
+    Zarządzanie ryzykiem cyberbezpieczeństwa i jegi wpływ na ludzi i aktywa organizacji. Na przykład jako analitykbezpieczeństwa można zostać poproszonym o monitorowanie systemów i urządzeń w wewnętrznej sieci organizacji, gdzie chcemy zidentyfikować potencjalne proleny z bezpieczeństwe
   2. Ochrona
+   Strategia używana do ocrony organizacji poprzez wdrażanie polityk, procedur, szkoleń oraz narzędzi pomagającyhc ograniczać zagrożenia cyber. Jesteśmy narażeni na nowe ataki i nieznane zagrożenia, dlatego należy
   3. Wykrywanie
+   Wykrywanie potencjalnych incydentów związanyc z cyberbezpieczeńśtwem, poprawę możliwości monitorowania, zwiększenie szybkości i skuteczności wykrywania. (Sprawdzenie konfguracji nowego urządzenia
   4. Reagowanie
-  5. Odzyskiwanie danych
+   Tworzenie upewnień że sotosowane są odpowiednie procedury w celu powtrczymania, zneutralizowania i analizowania incydentu, oraz wdraązanie ulepszeń procesu bezpieczeństwa
+  5. Odzyskiwanie danych 
+   Proces przywrócenia uszkodzonych systemów do normalnego dzałania, danych, aktywów (pliki finansowe, prawne) 
 
 **Korzyści**
 [dostajesz info że stacja robocza została naruszona.
@@ -91,3 +97,5 @@ Frameworki uzywane jako punkt wyjścia do opracownia planów minimalizujących r
  - gdzie rozpoczął się atak
 
 - Pracownik użył zainfekowanego telefonu podłączając go pod USB w służbowym kopmuterze
+
+## Fukcje Frameworka NIST
