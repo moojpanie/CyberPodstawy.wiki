@@ -74,15 +74,15 @@ Frameworki uzywane jako punkt wyjścia do opracownia planów minimalizujących r
 
 * Framework NIS  CSF składa się ze standardów, wytycznych i  najlepszych praktyk w celu zarządzania ryzykiem cyberbezpieczenstwa. Ten framework jest powszechnie szanowany i akceptowalny. 
  Składa się z pięciu podstawowych funkcji:
-  1. Identyfikacja 
+  1. Identyfikacja (identify)
     Zarządzanie ryzykiem cyberbezpieczeństwa i jegi wpływ na ludzi i aktywa organizacji. Na przykład jako analitykbezpieczeństwa można zostać poproszonym o monitorowanie systemów i urządzeń w wewnętrznej sieci organizacji, gdzie chcemy zidentyfikować potencjalne proleny z bezpieczeństwe
-  2. Ochrona
+  2. Ochrona (protect)
    Strategia używana do ocrony organizacji poprzez wdrażanie polityk, procedur, szkoleń oraz narzędzi pomagającyhc ograniczać zagrożenia cyber. Jesteśmy narażeni na nowe ataki i nieznane zagrożenia, dlatego należy
-  3. Wykrywanie
+  3. Wykrywanie (detect)
    Wykrywanie potencjalnych incydentów związanyc z cyberbezpieczeńśtwem, poprawę możliwości monitorowania, zwiększenie szybkości i skuteczności wykrywania. (Sprawdzenie konfguracji nowego urządzenia
-  4. Reagowanie
+  4. Reagowanie (respond)
    Tworzenie upewnień że sotosowane są odpowiednie procedury w celu powtrczymania, zneutralizowania i analizowania incydentu, oraz wdraązanie ulepszeń procesu bezpieczeństwa
-  5. Odzyskiwanie danych 
+  5. Odzyskiwanie danych  (recover)
    Proces przywrócenia uszkodzonych systemów do normalnego dzałania, danych, aktywów (pliki finansowe, prawne) 
 
 **Korzyści**
