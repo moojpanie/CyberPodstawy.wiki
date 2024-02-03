@@ -65,3 +65,29 @@ Uczciwość
 
 3. Availability (dostępność)
 oznacza, że ​​dane są dostępne dla tych, którzy są upoważnieni do ich wykorzystania. Jeśli system spełnia zarówno zasady dostępności, jak i poufności, dane można wykorzystać w razie potrzeby. W miejscu pracy może to oznaczać, że organizacja umożliwia zdalnym pracownikom dostęp do swojej wewnętrznej sieci w celu wykonywania ich pracy. Warto zaznaczyć, że dostęp do danych w sieci wewnętrznej jest w dalszym ciągu ograniczony, w zależności od tego, jakiego rodzaju dostępu potrzebują pracownicy, aby wykonywać swoją pracę. Jeśli na przykład pracownik pracuje w dziale księgowości organizacji, może potrzebować dostępu do kont firmowych, ale nie do danych związanych z bieżącymi projektami rozwojowymi. 
+
+## FRAMEWORK NIST
+Frameworki uzywane jako punkt wyjścia do opracownia planów minimalizujących ryzyka, zagrożeń i podatności. Na świecie są organizacje które tworzą frameworki dla cyberspecjalistów. 
+
+* NIST - siedziba w USA, ale zawarte wskazówki są w stanie pomóc analitykom bezpieczeństwa na całym świecie. Wskazują podstawowe praktyki w zakresie cyberbezpieczeństwa. 
+* Narodowy Instytut Normalizacji i Technologii
+
+* Framework CSF składa się ze standardów, wytycznych i  najlepszych praktyk w celu zarządzania ryzykiem cyberbezpieczenstwa. Ten framework jest powszechnie szanowany i akceptowalny. Składa się z pięciu podstawowych funkcji:
+  1. Identyfikacja
+  2. Ochrona
+  3. Wykrywanie
+  4. Reagowanie
+  5. Odzyskiwanie danych
+
+**Korzyści**
+[dostajesz info że stacja robocza została naruszona.
+ - Znajdujesz wskazany kompter i oddkrywasz, że jest podłaczone do niej nieznane urządzenie. 
+ - Blokujesz zdalne nieznane urządzenie
+ - Usuwasz zainfekowanej stacji aby zapobiec rozprzestrzenianiu się zagrożenia
+ - Używasz narzędzia do wykrywania wszelkich dodatkwych zachowań aktorów 
+ -  Identyfikujesz nieznane urządzenie
+ - jak doszło do zagrożenia
+ - czego dotyczył atak
+ - gdzie rozpoczął się atak
+
+- Pracownik użył zainfekowanego telefonu podłączając go pod USB w służbowym kopmuterze
