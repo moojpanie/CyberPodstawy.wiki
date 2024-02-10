@@ -32,7 +32,7 @@ Dokładny przegląd istniejącyhch kontroli w organizacji. ocenę potencjalnego 
   * Kontrole techniczne to rozwiązania sprzętowe i programowe stosowane w celu ochrony aktywów, np jak wykorzystanie systemów wykrywania włamań (IDS) i szyfrowanie.
   * Kontrole fizyczne odnoszą się do środków wprowadzonych w celu zapobiegania fizycznymdostęp do chronionych zasobów, takich jak kamery monitorujące i zamki.
 
-  * ocena zgodności
+ ocena zgodności
 organizacja nie przestrzega niezbędnych przepisów dotyczących zgodności.Przypominamy, że przepisy dotyczące zgodności to przepisy, które:organizacje muszą przestrzegać, aby zapewnić bezpieczeństwo prywatnych danych.W tym przykładzie organizacja prowadzi działalność na terenie Unii Europejskiej iakceptuje płatności kartami kredytowymi.Muszą więc przestrzegać RODO iStandard bezpieczeństwa danych kart płatniczych, czyli PCI DSS.
 
   * Komunikacja (przekazywanie wyników zainteresowanym stronom)
