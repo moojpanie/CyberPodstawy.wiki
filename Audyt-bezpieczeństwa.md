@@ -28,9 +28,9 @@ Ocena ryzyka podkreśla że kontrole są niewystarczające. Sprzęt na którym k
 - Jeśli nie to jakie kontrole i przepisu dot zgoności należy wdrożyć? 
 
 Dokładny przegląd istniejącyhch kontroli w organizacji. ocenę potencjalnego ryzyka dla tych aktywów,aby zapewnić skuteczność kontroli wewnętrznej i procesów.Aby to zrobić, analitycy na poziomie podstawowym mogą otrzymać zadanie klasyfikacjikontrole na następujące kategorie: kontrole administracyjne,kontrole techniczne i kontrole fizyczne.
-    * Kontrole administracyjne są powiązane z ludzkim elementem cyberbezpieczeństwa.Obejmują zasady i procedury, które definiują sposób działania organizacjizarządza danymi, na przykład wdrażając politykę haseł.
-    * Kontrole techniczne to rozwiązania sprzętowe i programowe stosowane w celu ochrony aktywów, np jak wykorzystanie systemów wykrywania włamań (IDS) i szyfrowanie.
-    * Kontrole fizyczne odnoszą się do środków wprowadzonych w celu zapobiegania fizycznymdostęp do chronionych zasobów, takich jak kamery monitorujące i zamki.
+  * Kontrole administracyjne są powiązane z ludzkim elementem cyberbezpieczeństwa.Obejmują zasady i procedury, które definiują sposób działania organizacjizarządza danymi, na przykład wdrażając politykę haseł.
+  * Kontrole techniczne to rozwiązania sprzętowe i programowe stosowane w celu ochrony aktywów, np jak wykorzystanie systemów wykrywania włamań (IDS) i szyfrowanie.
+  * Kontrole fizyczne odnoszą się do środków wprowadzonych w celu zapobiegania fizycznymdostęp do chronionych zasobów, takich jak kamery monitorujące i zamki.
 
   * ocena zgodności
 organizacja nie przestrzega niezbędnych przepisów dotyczących zgodności.Przypominamy, że przepisy dotyczące zgodności to przepisy, które:organizacje muszą przestrzegać, aby zapewnić bezpieczeństwo prywatnych danych.W tym przykładzie organizacja prowadzi działalność na terenie Unii Europejskiej iakceptuje płatności kartami kredytowymi.Muszą więc przestrzegać RODO iStandard bezpieczeństwa danych kart płatniczych, czyli PCI DSS.
