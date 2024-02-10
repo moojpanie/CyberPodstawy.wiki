@@ -10,3 +10,15 @@ SIEM - narzędzie do zarządzania informacjami i zdarzeniami dotyczącymi bezpie
 Ponieważ narzędzia SIEM indeksują i minimalizują liczbę logów, specjalista musi ręcznie przeglądać i analizować- ma zwiększoną efektywność i oszczędza czas.
 Narzędzia te muszą być prawidłowo skonfigurowane i dostosowane do potrzeb aby spełniały unikalne potrzeby bezpieczeństwa. W miarę pojawiania się nowych zagrożeń i słabych punktów, organizacje muszą stale dostosowywać narzędzia SIEM do swoich potrzeb  aby być pewnym że zagrozenia są wykrywane i szybko eliminowane. 
 
+## Zastosowanie SIEM
+
+* Dashboard - PRezentacja informacji w telefonie lub na innym urządzeniu, w sposób łatwy do zrozumienia. 
+              Aplikacja pogodowa wyświetla dane takie jak temperatura, opady, prędkość wiatru czy prognozę za pomocą wykresów i innych elementów wizualnych. Dzięki temu formatowi możńa szybko zweryfikować trendy pogodowe i przygotować się na pokazaną pogodę.
+Na podobnej zasadzie pulpity nawigacyjne SIEM (jako wykresy czy tabele) które pomagają analitykom podejmować szybkie i świadome decyzje dotyczące bezpieczeństwa ich organizacji 
+(Alert o podejrzanej próbie logowania - korzystając z dashboardu widać że było 500 prób logowania w czasie 5 minut i to z odległej lokalizacji
+
+Oprócz powyższego zestawienia zapewnia kompleksowe zestawieine danych związanych z bezpieczeństwen. NA panelach można znaleźć rónze wskazniki.
+ Kluczowymi atrybutami technicznymi które służą do oceny wydajności apliakcji są takie mtryki jak:
+ - czas reakcji, 
+ - dostępność, 
+ - awaryjność  
