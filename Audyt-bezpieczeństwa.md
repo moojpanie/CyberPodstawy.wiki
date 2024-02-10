@@ -1,13 +1,34 @@
 # Security Audit
+Audyt bezpieczeństwa to przegląd kontroli bezpieczeństwa, zasad i procedur organizacji pod kątem zbioru oczekiwań. Audyty to niezależne przeglądy, które oceniają, czy organizacja spełnia kryteria wewnętrzne i zewnętrzne. Kryteria wewnętrzne obejmują określone zasady, procedury i najlepsze praktyki. Kryteria zewnętrzne obejmują zgodność z przepisami, przepisami prawa i przepisami federalnymi.
+
+Ponadto audyt bezpieczeństwa może zostać wykorzystany do oceny ustanowionych w organizacji mechanizmów kontroli bezpieczeństwa. Przypominamy, że kontrole bezpieczeństwa to zabezpieczenia zaprojektowane w celu ograniczenia określonych zagrożeń bezpieczeństwa. 
+
+Audyty pomagają zapewnić przeprowadzenie kontroli bezpieczeństwa (tj. codzienne monitorowanie informacji dotyczących bezpieczeństwa i pulpitów zarządzania zdarzeniami) w celu zidentyfikowania zagrożeń, ryzyka i luk w zabezpieczeniach. Pomaga to w utrzymaniu stanu zabezpieczeń organizacji. Jeśli wystąpią problemy związane z bezpieczeństwem, należy wdrożyć proces zaradczy.
+
+
 1. Zewnętrzny
 2. Wewnętrzny
 * prowadzony przez zespół ludzi
    - specjlista ds. zgodności organizacji
    - menadżer ds. bezpieczeństwa
    - inni członkowie zespołu ds. bezpieczeństwa
+
+
+Czynniki wpływające na audyty
+Czynniki determinujące rodzaje audytów wdrażanych przez organizację obejmują: 
+
+* Typ przemysłu
+* Rozmiar organizacji
+* Powiązania z obowiązującymi przepisami rządowymi
+* Położenie geograficzne firmy
+* Decyzja biznesowa dotycząca przestrzegania określonych przepisów
+Rola ram i kontroli w audytach
+Oprócz zgodności należy wspomnieć o roli ram i kontroli w audytach bezpieczeństwa. Ramy takie jak Ramy Cyberbezpieczeństwa Narodowego Instytutu Standardów i Technologii (NIST CSF) oraz seria międzynarodowych norm bezpieczeństwa informacji (ISO 27000) mają na celu pomóc organizacjom przygotować się do audytów bezpieczeństwa zgodności z przepisami. Przestrzegając tych i innych odpowiednich ram, organizacje mogą zaoszczędzić czas podczas przeprowadzania audytów zewnętrznych i wewnętrznych. Ponadto ramy stosowane wraz z mechanizmami kontrolnymi mogą wspierać zdolność organizacji do dostosowania się do wymogów i standardów zgodności z przepisami.  
+
 * **Cel: **
-Służy poprawie stanu bezpieczeństwa organizacji i pomaga organizacji uniknąć kar finansowych  ze względu na brak zgodności. 
-Identyfikują ryzyko organizacjne, oceniają kontrolę i korygują problemy związane ze zgodnością
+Celem audytu jest zapewnienie, że praktyki informatyczne (IT) organizacji spełniają standardy branżowe i organizacyjne. Celem jest identyfikacja i zajęcie się obszarami wymagającymi środków zaradczych i wzrostu. Audyty wyznaczają kierunek i jasność, identyfikując obecne awarie i opracowując plan ich naprawienia. 
+
+Aby chronić dane i uniknąć kar i grzywien ze strony agencji rządowych, należy przeprowadzać audyty bezpieczeństwa. Częstotliwość audytów zależy od lokalnych przepisów prawa i federalnych przepisów dotyczących zgodności.
 ### Typowe elementy audytów wewnętrznych
 1.Proces planowania
    * ustalenie zakresu audytu
@@ -42,5 +63,47 @@ AUDYT wewnętrzny to świtny sposób na identyfikację luk w organizacji. Pozwal
 2. procedury i technologie mogące mieć wpływ na stan bezpieczeństwa organizacji. 
      
 
+# LISTA KONTROLNA AUDYTU
 
-y
+Przed przeprowadzeniem audytu konieczne jest utworzenie listy kontrolnej audytu. Lista kontrolna składa się zazwyczaj z następujących obszarów zainteresowania:
+
+Określ zakres audytu
+
+Audyt powinien:
+
+Wymień zasoby, które zostaną ocenione (np. zapory sieciowe są poprawnie skonfigurowane, informacje umożliwiające identyfikację użytkownika są bezpieczne, zasoby fizyczne są zablokowane itp.) 
+
+Zwróć uwagę, w jaki sposób audyt pomoże organizacji osiągnąć pożądane cele
+
+Wskaż, jak często należy przeprowadzać audyt
+
+Uwzględnij ocenę zasad, protokołów i procedur organizacji, aby upewnić się, że działają zgodnie z zamierzeniami i są wdrażane przez pracowników
+
+Dokończ ocenę ryzyka
+
+Ocena ryzyka służy do oceny zidentyfikowanych ryzyk organizacyjnych związanych z budżetem, kontrolami, procesami wewnętrznymi i standardami zewnętrznymi (tj. przepisami).
+
+Przeprowadź audyt
+
+Przeprowadzając audyt wewnętrzny, ocenisz bezpieczeństwo zidentyfikowanych aktywów objętych zakresem audytu.
+
+Utwórz plan łagodzący
+
+Plan łagodzenia to strategia opracowana w celu obniżenia poziomu ryzyka i potencjalnych kosztów, kar lub innych problemów, które mogą negatywnie wpłynąć na stan bezpieczeństwa organizacji. 
+
+Przekaż wyniki zainteresowanym stronom
+
+Końcowym rezultatem tego procesu jest przedstawienie szczegółowego raportu z ustaleń, sugestii ulepszeń niezbędnych do obniżenia poziomu ryzyka organizacji oraz przepisów i standardów zgodności, których organizacja musi przestrzegać.
+
+Kluczowe wnioski
+W tej lekturze dowiedziałeś się więcej o audytach bezpieczeństwa, w tym o tym, czym są; dlaczego są prowadzone; oraz rola ram, kontroli i zgodności w audytach. 
+
+Chociaż na temat audytów bezpieczeństwa można dowiedzieć się znacznie więcej, to wprowadzenie ma na celu pomóc Ci w przeprowadzeniu własnego audytu w ramach zadania z zakresu autorefleksji w dalszej części tego kursu.
+
+Zasoby, w których można uzyskać więcej informacji
+Zasoby, które możesz wykorzystać, aby lepiej zrozumieć audyty w przestrzeni cyberbezpieczeństwa, to: 
+
+[Zasoby oceny i audytu](https://www.nist.gov/cyberframework/assessment-auditing-resources)
+  
+
+[Plan odzyskiwania danych po awarii IT](https://www.ready.gov/it-disaster-recovery-plan)
