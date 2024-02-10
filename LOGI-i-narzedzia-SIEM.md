@@ -41,3 +41,30 @@ Wdrożenie automatyzacji pomoże także zespołom ds. bezpieczeństwa szybciej r
 
 ## Kluczowe wnioski
 Narzędzia SIEM odgrywają główną rolę w monitorowaniu danych organizacji. Jako początkujący analityk bezpieczeństwa możesz monitorować pulpity nawigacyjne SIEM w ramach codziennych zadań. Regularne badanie nowych osiągnięć w technologii SIEM pomoże Ci się rozwijać i dostosowywać do zmian w dziedzinie cyberbezpieczeństwa. Przetwarzanie w chmurze, integracja aplikacji SIEM i automatyzacja to tylko niektóre z osiągnięć, jakich specjaliści ds. bezpieczeństwa mogą się spodziewać w przyszłej ewolucji narzędzi SIEM.
+
+
+# Popularne narzędzia SIEM
+** Własne lokalne narzędzie SIEM wymaga od organizacji: **
+- instalacji
+- obsługi 
+- utrzymania
+- odpowiedniej wydajności serwera ( w przypadku własnej infrastruktury fizycznej)
+- Zarządzanie 
+- Utrzymywanie przez dział IT organizacji
+
+Własne narzędzia SIEm są idealne do utrzymania fizycznej kontroli nad poufnymi danymi.
+
+** SIEM  w chmurze **
+- hostowane w chmurze
+- zarządzane przez dostawców SIEM (remote online)
+- idealne gdy nie ma budżetu na tworzenie własnej infrastruktury
+
+** HYBRYDA SIEM **
+- hostowanie w chmurze i lokalnie 
+- można wykorzystać zalety chmury, zachowując fizyczną kontrolę nad poufnymi danymi
+
+# Przykładowe popularne narzędzia SIEM
+- Splunk - platforma do analizy danych - 
+- Splunk Enterprise - narzędzie hostowane samodzielnie, Służy do przechowywania, analizowania i wyszukiwania plików z logami w celu dostarczenia informacji o bezpieczeńśtwie w czasie rzeczywistym. 
+- Splunk Cloud - Hostowane w chmurze i służy do gromadzenia, wyszukiwania i monitorowania danych dziennikó. JEst pomocny dla organizacji korzystakąc ze środowis wyłącznie chmurowych, 
+- Google Cronicle - Narzędzie działające w chmurze, zaprojektowane do przechowywania, alalizowania i wyszukiwania danych. Chronicle zapewnia monitowowanie logów, analizę i gromadzenie danych. JEst wymuszone aby był w pełni dostępny(Available) elastyczny (Flexibility)i skalowalny! (Scalability)
