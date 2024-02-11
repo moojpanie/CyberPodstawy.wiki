@@ -72,3 +72,10 @@ Stan bezpieczeństwa: zdolność organizacji do zarządzania obroną krytycznych
 
 Threat: Any circumstance or event that can negatively impact assets
 Zagrożenie: każda okoliczność lub zdarzenie, które może mieć negatywny wpływ na aktywa
+
+Incident response: An organization’s quick attempt to identify an attack, contain the damage, and correct the effects of a security breach
+Reakcja na incydent: szybka próba zidentyfikowania ataku przez organizację, powstrzymania szkód i naprawienia skutków naruszenia bezpieczeństwa
+
+Playbook: Podręcznik zawierający szczegółowe informacje na temat wszelkich działań operacyjnych
+Playbook: A manual that provides details about any operational action
+
