@@ -15,6 +15,8 @@ Rodzaje playbooków
 - alerty bezpieczeństwa / security alerts
 - celów specyficznych dla zespołów / teams-specific purposes
 - celów specyficznych dla produktów / product-specific purposes
+- Podział na różne rodzaje ataków (ransomware, złośliwe oprogramownaie, rozporoszona odmowa usługi itp_
+ransomware, malware, distributed denial of service, and more
 
 
 ## Incident response playbook 
@@ -72,3 +74,9 @@ Aktualizacja playbooków
 * The cybersecurity landscape changes due to evolving threat actor tactics and techniques.
 
 Po otrzymaniu alertu SIEM możńa skorzystać z odpowiedniego playbooka aby kierować procesem reagownaia. Narzędzia i podręczniki SIEM współpracują ze sobą , aby zapewnić zorganizowany i skuteczny sposób reagowania na potencjalne zincydenty związane z bezpieczeńśtwem
+
+# WYKORZYTSANIE PLAYBOOKA
+1. Ocena alertu. 
+Ustalenie czy alert rzeczywiście istnieje- dlaczego alert został wygenerowany przez SIEM. Można przeanalizować dane dziennika i powiązane metryki. 
+
+2. 
