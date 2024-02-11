@@ -76,7 +76,18 @@ Aktualizacja playbooków
 Po otrzymaniu alertu SIEM możńa skorzystać z odpowiedniego playbooka aby kierować procesem reagownaia. Narzędzia i podręczniki SIEM współpracują ze sobą , aby zapewnić zorganizowany i skuteczny sposób reagowania na potencjalne zincydenty związane z bezpieczeńśtwem
 
 # WYKORZYTSANIE PLAYBOOKA
+Spójny proces do naśladowania przez specjalistów 
+
 1. Ocena alertu. 
 Ustalenie czy alert rzeczywiście istnieje- dlaczego alert został wygenerowany przez SIEM. Można przeanalizować dane dziennika i powiązane metryki. 
 
-2. 
+2. Action and tools to use to contain the malware and reduce further damage.
+Działania i narzędzia do powstrzymania złośliwego oprogramowania i ograniczenia dalszych szkód. 
+Np odizilowanie ub odłączenie zainfekowanego systemu sieciowego aby zapobiec rozprzestrzeniania się złośliwego oprogramowania do innych częsci sieci.
+
+3. Po opanowaniu zdarzenia zatarcie wszelkich śladów zdarzenia i przywrócenie dotkniętych systemów do normalnej pracy. 
+Podręcznik może instruować analityka jak przywrócić uszkodzony system operacyjny a następnie przywrócić dane, których to dotyczy, za pomocą czystej kopii zapasowej utworzonej przed epidemią złośliwego oprogramowania.
+
+4. Po wyjaśnieniu incydentu podręcznik instruuje analityka, jakie działania ma wykonać po zdarzeniu oraz koordynację sił z zespołem bezpieczeńśtwa. 
+Niektóre działania obejmują utworzenie raportu końcowego informując interesariuszy lub zgłoszenie zdarzenia odpowiednim organim zajmującym się dochodzeniami w sprawie cybeprzestępstw.
+
