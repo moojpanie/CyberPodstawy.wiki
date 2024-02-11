@@ -1,4 +1,4 @@
-Playbook - podręcznik zapewniający szczegółowe informacje na temat wszelkich działań operacyjnych. Wyjaśnia również jakie narzędzia należy stosować w odpwoiedzi na incydent związany z bezpieczeństwem. W branży cyberbezpieczeństwa podręczniki są niezbędne! 
+Playbook - czasem nazywane elementami Runbook, zapewniają szczegółowe działania. podręcznik zapewniający szczegółowe informacje na temat wszelkich działań operacyjnych. Wyjaśnia również jakie narzędzia należy stosować w odpwoiedzi na incydent związany z bezpieczeństwem. W branży cyberbezpieczeństwa podręczniki są niezbędne! 
 Playbooki dają spójną listę działań, co pozwala przejść przez nie w ustalony sposób niezależnie od tego, kto pracuje nad daną sprawą.
 
 Lista kroków
